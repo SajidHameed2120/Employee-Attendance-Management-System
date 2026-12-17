@@ -10,7 +10,7 @@ venv/
 
 # Environment variables and secrets
 .env
-.env.*
+.env.*gi
 
 # Keep example configuration
 !.env.example
